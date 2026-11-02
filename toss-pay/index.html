@@ -519,7 +519,7 @@ html{scroll-behavior:smooth}
     </li>
     <li class="ajf-step">
       <div class="ajf-q"><span class="ajf-no">2</span><h4>숙소에 토스페이 적용 표시가 있나요?</h4><p class="ajf-yes">예 → 다음 확인</p></div>
-      <div class="ajf-no-box"><p class="ajf-no-lb">아니오라면</p><p>대상 호텔이 아니거나 투숙일이 행사 기간 밖입니다. 체크인 날짜를 연말 이전으로 옮기거나 표시가 있는 다른 숙소를 고르세요.</p></div>
+      <div class="ajf-no-box"><p class="ajf-no-lb">아니오라면</p><p>대상 호텔이 아니거나 투숙일이 행사 기간 밖입니다. 투숙일이 2026.11.1~2027.1.31 안에 드는지 확인하거나 표시가 있는 다른 숙소를 고르세요.</p></div>
     </li>
     <li class="ajf-step">
       <div class="ajf-q"><span class="ajf-no">3</span><h4>지금 결제하는 객실을 골랐나요?</h4><p class="ajf-yes">예 → 다음 확인</p></div>
@@ -555,7 +555,7 @@ html{scroll-behavior:smooth}
       <p class="aje-jp-rate">11%</p>
       <h4 class="aje-jp-name">국내·해외 호텔 토스페이 할인</h4>
       <p class="aje-jp-desc">예약 건당 최대 $100까지 할인됩니다. 할인코드 입력 없이 토스페이 결제 시 자동 적용됩니다.</p>
-      <p class="aje-jp-date">예약 이번 달 한정 · 투숙 연말까지</p>
+      <p class="aje-jp-date">예약 2026.11.1~11.30 · 투숙 2026.11.1~2027.1.31</p>
       <a class="aje-jp-cta" href="https://app.ac/RtpXV1M83" target="_self" rel="nofollow sponsored noopener">할인 받기</a>
     </li>
     <li class="aje-jp">
@@ -580,13 +580,13 @@ html{scroll-behavior:smooth}
         <tr><th scope="row" data-label="항목">대상 숙소</th><td data-label="내용">토스페이 적용 표시 국내·해외 호텔</td><td data-label="놓치기 쉬운 점">표시가 없으면 대상이 아닙니다.</td></tr>
         <tr><th scope="row" data-label="항목">결제 방식</th><td data-label="내용">지금 결제(선결제)</td><td data-label="놓치기 쉬운 점">현장 결제 객실은 제외됩니다.</td></tr>
         <tr><th scope="row" data-label="항목">중복</th><td data-label="내용">다른 할인·할인코드와 중복 불가</td><td data-label="놓치기 쉬운 점">할인코드 칸은 비워 두세요.</td></tr>
-        <tr><th scope="row" data-label="항목">기간</th><td data-label="내용">예약 이번 달 한정 · 투숙 연말까지</td><td data-label="놓치기 쉬운 점">예약일과 투숙일 조건을 모두 맞춰야 합니다.</td></tr>
+        <tr><th scope="row" data-label="항목">기간</th><td data-label="내용">예약 2026.11.1~11.30 · 투숙 2026.11.1~2027.1.31</td><td data-label="놓치기 쉬운 점">예약일과 투숙일 조건을 모두 맞춰야 합니다.</td></tr>
       </tbody>
     </table>
   </div>
 
   <h3 class="ajt-h3">객실 요금별 11% 할인액</h3>
-  <p class="ajt-h3-desc">한도 $100에 닿기 전까지는 요금이 오를수록 할인액도 그대로 커집니다.</p>
+  <p class="ajt-h3-desc">할인 대상 객실료 기준입니다. 세금·서비스 요금·추가 요금은 할인에서 제외되며, 결제액은 객실료에서 할인액을 뺀 뒤 별도 요금을 더해 계산합니다.</p>
   <div class="ajt-tablewrap">
     <table class="ajt-table">
       <caption class="ajt-caption">객실 요금별 토스페이 11% 할인액</caption>
@@ -595,7 +595,7 @@ html{scroll-behavior:smooth}
         <tr><th scope="row" data-label="객실 요금">$150</th><td data-label="11% 할인액"><strong>$16.5</strong></td><td data-label="실제 할인율">11%</td></tr>
         <tr><th scope="row" data-label="객실 요금">$400</th><td data-label="11% 할인액"><strong>$44</strong></td><td data-label="실제 할인율">11%</td></tr>
         <tr><th scope="row" data-label="객실 요금">$700</th><td data-label="11% 할인액"><strong>$77</strong></td><td data-label="실제 할인율">11%</td></tr>
-        <tr><th scope="row" data-label="객실 요금">$909</th><td data-label="11% 할인액"><strong>$100</strong></td><td data-label="실제 할인율">11% (한도 도달)</td></tr>
+        <tr><th scope="row" data-label="객실 요금">$909</th><td data-label="11% 할인액"><strong>$99.99</strong></td><td data-label="실제 할인율">11% (한도 직전)</td></tr>
         <tr><th scope="row" data-label="객실 요금">$1,500</th><td data-label="11% 할인액"><strong>$100</strong></td><td data-label="실제 할인율">약 6.7%</td></tr>
       </tbody>
     </table>
@@ -620,7 +620,7 @@ html{scroll-behavior:smooth}
     <li class="ajt-tip"><p class="ajt-no">04</p><div><h4 class="ajt-name">결제 직전 할인 금액 확인</h4><p class="ajt-desc">최종 금액에 11% 할인과 금액별 즉시할인이 반영됐는지 확인한 뒤 결제를 마치세요.</p></div></li>
   </ol>
   <div class="ajk-notes">
-    <div class="ajk-note ajk-note-fix"><h3 class="ajk-note-title">할인이 안 보일 때</h3><ul><li>전용 링크로 다시 접속하세요.</li><li>투숙일이 연말 이전인지 확인하세요.</li><li>입력한 할인코드를 지우세요.</li></ul></div>
+    <div class="ajk-note ajk-note-fix"><h3 class="ajk-note-title">할인이 안 보일 때</h3><ul><li>전용 링크로 다시 접속하세요.</li><li>투숙일이 2026.11.1~2027.1.31 안인지 확인하세요.</li><li>입력한 할인코드를 지우세요.</li></ul></div>
     <div class="ajk-note ajk-note-warn"><h3 class="ajk-note-title">주의사항</h3><ul><li>현장 결제 객실은 제외됩니다.</li><li>다른 할인과 중복되지 않습니다.</li><li>토스뱅크 체크카드 행사와는 별개입니다.</li></ul></div>
     <div class="ajk-note ajk-note-tip"><h3 class="ajk-note-title">적용 팁</h3><ul><li>객실 요금 $909 안팎이면 11%를 온전히 받습니다.</li><li>원화 30만 원을 넘기면 즉시할인이 4,000원으로 오릅니다.</li></ul></div>
   </div>
